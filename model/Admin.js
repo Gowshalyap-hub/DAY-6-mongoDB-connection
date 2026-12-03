@@ -20,6 +20,22 @@ const adminSchema = new mongoose.Schema({
         required: true,
         minlength: 6,
         maxlength: 100
+    },
+    fileUrl: {
+        type: String,
+        default: null
+    },
+    filePublicId: {
+        type: String,
+        default: null
+    },
+    fileName: {
+        type: String,
+        default: null
+    },
+    fileMimeType: {
+        type: String,
+        default: null
     }
     },{
     timestamps: true

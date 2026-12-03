@@ -33,6 +33,22 @@ const userSchema = new mongoose.Schema({
     role: {
         type:String,
         enum: ["User","Admin"],
+    },
+    fileUrl: {
+        type: String,
+        default: null
+    },
+    filePublicId: {
+        type: String,
+        default: null
+    },
+    fileName: {
+        type: String,
+        default: null
+    },
+    fileMimeType: {
+        type: String,
+        default: null
     }
     },{
     timestamps: true
